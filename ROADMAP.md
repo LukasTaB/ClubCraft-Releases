@@ -1,6 +1,6 @@
 # ClubCraft – Roadmap
 
-**Statusstand:** Release [v0.5.1](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.1), 30.11.2026.
+**Statusstand:** Release [v0.5.2](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.2), 30.11.2026.
 
 Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilweise“ bedeutet, dass ein Teil des genannten Umfangs verfügbar ist. Diese Roadmap enthält nur die vorgegebenen Entwicklungsziele; neue Funktionen oder Ziele werden nur nach Freigabe ergänzt. Der Stand wird bei jedem Release abgeglichen.
 
@@ -11,12 +11,12 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 - Mandantenfähigkeit — **Umgesetzt:** Mehrere getrennte, verschlüsselte Vereinsbestände pro Profil verwalten und wechseln.
 - Mitgliederverwaltung — **Teilweise:** Mitgliederakte, Mitgliedschaftszeiträume, Stichtagsansichten, Beiträge und BLSV-Export sind vorhanden; die PC-VAB-Funktionsabdeckung ist noch nicht vollständig.
 - Vereinsstammdaten — **Umgesetzt:** Vereins- und Kontaktdaten, SEPA-Gläubigerdaten sowie Vereinsfarben und Logo pflegen.
-- SEPA-Mandatsverwaltung mit optionaler Ablage eingescannter Mitgliedsanträge — **Teilweise:** Mandats- und Zahlungsdaten lassen sich pflegen, importieren und für Einzüge prüfen. Eine Ablage eingescannter Anträge ist offen.
-- Mitgliedskonten inklusive Rücklastschriften — **Teilweise:** Konten führen Beiträge, Zahlungen, Korrekturen und begründete Stornos. Ein eigener Rücklastschriftablauf ist offen.
+- SEPA-Mandatsverwaltung mit optionaler Ablage eingescannter Mitgliedsanträge — **Umgesetzt:** Mandats- und Zahlungsdaten lassen sich pflegen, importieren und für Einzüge prüfen. Gescannte Mitgliedsanträge und Mandate können verschlüsselt in der Mitgliederakte abgelegt werden.
+- Mitgliedskonten inklusive Rücklastschriften — **Umgesetzt:** Teil- und Sammelzahlungen lassen sich auf Forderungen eines Mitglieds verteilen. Offene Einzelbeträge und Aufhebungen bleiben zum Stichtag nachvollziehbar. Rücklastschriften sind mit dem exportierten Mitgliedseinzug und gegebenenfalls Gegenbuchungen verknüpft.
 - Zuverlässige und jederzeit mögliche SEPA-Dateierstellung — **Umgesetzt:** Vereinslastschriften werden als `pain.008.001.08` gespeichert; frühere Dateien lassen sich unverändert erneut speichern. Bankeinreichung und Bankannahme sind damit nicht bestätigt.
-- Erweiterte Sponsorenverwaltung inklusive SEPA — **Teilweise:** Sponsorenkonten, Abrechnungen, Zahlungen, Stornos, Import und eigene SEPA-Dateien sind vorhanden; die Funktionsabdeckung ist noch nicht vollständig.
-- Sortierungen, Filter und Selektionen — **Teilweise:** Mitglieder lassen sich suchen und nach Status und Sparte filtern; Mehrfachauswahl und Sammelaktionen sind verfügbar. Der vollständige PC-VAB-Umfang ist offen.
-- Import, Export und Massenänderungen — **Teilweise:** Unterstützte CSV-/SST-Importe, CSV- und Excel-Exporte sowie ausgewählte Sammeländerungen sind vorhanden; der Funktionsumfang ist begrenzt.
+- Erweiterte Sponsorenverwaltung inklusive SEPA — **Teilweise:** Sponsorenkonten, Abrechnungen, Zahlungen, Stornos und eigene SEPA-Dateien sind vorhanden. Beitragslauf und SEPA-Lastschrift bieten eine Auswahl für Mitglieder und Sponsoren.
+- Sortierungen, Filter und Selektionen — **Teilweise:** Mitglieder und Sponsoren lassen sich suchen und filtern. Mehrfachauswahl und Sammelaktionen mit Vorschau sind in beiden Listen verfügbar. Der vollständige PC-VAB-Umfang ist offen.
+- Import, Export und Massenänderungen — **Teilweise:** CSV-/SST-Importe für Mitglieder und Sponsoren nutzen dieselbe Ansicht. CSV- und Excel-Exporte sowie ausgewählte Sammeländerungen sind vorhanden.
 - Datensicherung und Wiederherstellung über Exportdateien — **Umgesetzt:** Versionierte `.clubcraft`-Dateien lassen sich exportieren und wiederherstellen; Dateiverschlüsselung ist optional.
 
 ## Phase 2 – Automatisierung und Kommunikation
