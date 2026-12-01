@@ -1,8 +1,13 @@
 # ClubCraft – Roadmap
 
-**Statusstand:** Release [v0.5.3](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.3), 01.12.2026.
+**Statusstand:** Release [v0.5.4](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.4), 01.12.2026.
 
 Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilweise“ bedeutet, dass ein Teil des genannten Umfangs verfügbar ist. Diese Roadmap enthält nur die vorgegebenen Entwicklungsziele; neue Funktionen oder Ziele werden nur nach Freigabe ergänzt. Der Stand wird bei jedem Release abgeglichen.
+
+## Nächste Schritte
+
+1. Weitere vorhandene LibreOffice- und Fakturama-Vorlagen den passenden Abrechnungsfällen zuordnen.
+2. Rechnungsversand mit Vorschau, Freigabe und Versandverlauf ergänzen.
 
 ## Phase 1 – Grundfunktionen
 
@@ -23,8 +28,8 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 
 **Hohe Priorität**
 
-- Formular- und Vorlagengenerator — **Offen.**
-- Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Teilweise:** Aus gebuchten Mitglieds- und Sponsorenbeiträgen lassen sich mit wiederverwendbaren Vorlagen Rechnungen ausstellen und aus dem Rechnungsarchiv als PDF speichern. ZUGFeRD-E-Rechnungen sind offen.
+- Formular- und Vorlagengenerator — **Teilweise:** Rechnungslayouts lassen sich je Quelle als LibreOffice-OTT importieren. Die allgemeine Rechnung und die Bandenwerbung sind erprobt. Weitere Abrechnungsfälle und ein allgemeiner Formulargenerator sind offen.
+- Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Umgesetzt:** Gebuchte Mitglieds- und Sponsorenbeiträge lassen sich mit PDF-Entwurf ausstellen. Mit einem OTT-Layout und lokalem LibreOffice unterstützt der Rechnungslauf außerdem Hybrid-PDFs im Profil ZUGFeRD EN 16931. Die ausgestellten PDF-Dateien aus OTT-Layouts bleiben im Archiv unverändert verfügbar.
 - E-Mail-Versand inklusive Rechnungsversand — **Offen.**
 - MCP-Server zur Anbindung von KI-Assistenten an ClubCraft — **Offen.**
 
