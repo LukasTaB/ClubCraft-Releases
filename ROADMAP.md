@@ -1,6 +1,6 @@
 # ClubCraft – Roadmap
 
-**Statusstand:** Release [v0.5.2](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.2), 30.11.2026.
+**Statusstand:** Release [v0.5.3](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.3), 01.12.2026.
 
 Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilweise“ bedeutet, dass ein Teil des genannten Umfangs verfügbar ist. Diese Roadmap enthält nur die vorgegebenen Entwicklungsziele; neue Funktionen oder Ziele werden nur nach Freigabe ergänzt. Der Stand wird bei jedem Release abgeglichen.
 
@@ -14,7 +14,7 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 - SEPA-Mandatsverwaltung mit optionaler Ablage eingescannter Mitgliedsanträge — **Umgesetzt:** Mandats- und Zahlungsdaten lassen sich pflegen, importieren und für Einzüge prüfen. Gescannte Mitgliedsanträge und Mandate können verschlüsselt in der Mitgliederakte abgelegt werden.
 - Mitgliedskonten inklusive Rücklastschriften — **Umgesetzt:** Teil- und Sammelzahlungen lassen sich auf Forderungen eines Mitglieds verteilen. Offene Einzelbeträge und Aufhebungen bleiben zum Stichtag nachvollziehbar. Rücklastschriften sind mit dem exportierten Mitgliedseinzug und gegebenenfalls Gegenbuchungen verknüpft.
 - Zuverlässige und jederzeit mögliche SEPA-Dateierstellung — **Umgesetzt:** Vereinslastschriften werden als `pain.008.001.08` gespeichert; frühere Dateien lassen sich unverändert erneut speichern. Bankeinreichung und Bankannahme sind damit nicht bestätigt.
-- Erweiterte Sponsorenverwaltung inklusive SEPA — **Teilweise:** Sponsorenkonten, Abrechnungen, Zahlungen, Stornos und eigene SEPA-Dateien sind vorhanden. Beitragslauf und SEPA-Lastschrift bieten eine Auswahl für Mitglieder und Sponsoren.
+- Erweiterte Sponsorenverwaltung inklusive SEPA — **Teilweise:** Sponsorenkonten, Abrechnungen, Zahlungen, Stornos, eigene SEPA-Dateien und die zugehörigen Rücklastschriften sind vorhanden. Beitragslauf und SEPA-Lastschrift bieten eine Auswahl für Mitglieder und Sponsoren.
 - Sortierungen, Filter und Selektionen — **Teilweise:** Mitglieder und Sponsoren lassen sich suchen und filtern. Mehrfachauswahl und Sammelaktionen mit Vorschau sind in beiden Listen verfügbar. Der vollständige PC-VAB-Umfang ist offen.
 - Import, Export und Massenänderungen — **Teilweise:** CSV-/SST-Importe für Mitglieder und Sponsoren nutzen dieselbe Ansicht. CSV- und Excel-Exporte sowie ausgewählte Sammeländerungen sind vorhanden.
 - Datensicherung und Wiederherstellung über Exportdateien — **Umgesetzt:** Versionierte `.clubcraft`-Dateien lassen sich exportieren und wiederherstellen; Dateiverschlüsselung ist optional.
@@ -24,7 +24,7 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 **Hohe Priorität**
 
 - Formular- und Vorlagengenerator — **Offen.**
-- Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Teilweise:** Rechnungsbeiträge lassen sich als CSV exportieren; Rechnungserstellung und ZUGFeRD sind offen.
+- Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Teilweise:** Aus gebuchten Mitglieds- und Sponsorenbeiträgen lassen sich mit wiederverwendbaren Vorlagen Rechnungen ausstellen und aus dem Rechnungsarchiv als PDF speichern. ZUGFeRD-E-Rechnungen sind offen.
 - E-Mail-Versand inklusive Rechnungsversand — **Offen.**
 - MCP-Server zur Anbindung von KI-Assistenten an ClubCraft — **Offen.**
 
