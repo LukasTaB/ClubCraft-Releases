@@ -1,6 +1,6 @@
 # ClubCraft – Roadmap
 
-**Statusstand:** Release [v0.5.5](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.5), 02.12.2026.
+**Statusstand:** Release [v0.5.6](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.6), 02.12.2026.
 
 Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilweise“ bedeutet, dass ein Teil des genannten Umfangs verfügbar ist. Diese Roadmap enthält nur die vorgegebenen Entwicklungsziele; neue Funktionen oder Ziele werden nur nach Freigabe ergänzt. Der Stand wird bei jedem Release abgeglichen.
 
@@ -26,8 +26,8 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 
 - Formular- und Vorlagengenerator — **Teilweise:** Acht vorhandene LibreOffice- und Fakturama-Layouts lassen sich je Verwendungszweck zuordnen und als Muster-PDF prüfen. Ein allgemeiner Formulargenerator bleibt offen.
 - Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Umgesetzt:** Gebuchte Mitglieds- und Sponsorenbeiträge lassen sich mit PDF-Entwurf ausstellen. Mit einem OTT-Layout und lokalem LibreOffice unterstützt der Rechnungslauf außerdem Hybrid-PDFs im Profil ZUGFeRD EN 16931. Die ausgestellten PDF-Dateien aus OTT-Layouts bleiben im Archiv unverändert verfügbar.
-- E-Mail-Versand inklusive Rechnungsversand — **Teilweise:** Rechnungs-E-Mails mit PDF-Anhang lassen sich nach Vorschau und Freigabe per SMTP senden. Der Versandverlauf steht im Rechnungsarchiv. E-Mails für weitere Vereinsabläufe stehen noch aus.
-- MCP-Server zur Anbindung von KI-Assistenten an ClubCraft — **Offen.**
+- E-Mail-Versand inklusive Rechnungsversand — **Teilweise:** Rechnungs-E-Mails mit PDF-Anhang lassen sich nach Einzel- oder Sammelvorschau und Freigabe per SMTP senden. Sammelversand lässt sich anhalten und fortsetzen. Der Versandverlauf steht bei jeder Rechnung im Archiv. E-Mails für weitere Vereinsabläufe stehen noch aus.
+- MCP-Server zur Anbindung von KI-Assistenten an ClubCraft — **Umgesetzt:** Lokalen MCP-Zugriff in ClubCraft ein- und ausschalten. Werkzeuge einzeln oder nach Bereichen freigeben, vollständig aktivieren und für den geöffneten Verein ausführen. Die Freigabe deckt 121 registrierte Anwendungsaktionen von Vereinsverwaltung, Mitgliedern, Sponsoren, Finanzen, Rechnungen, SEPA und Datenverwaltung bis zu Updates ab. Vereinswechsel und Abmeldung beenden den Zugang. Anmelden und Berechtigungen verwalten erfolgt in ClubCraft.
 
 ## Phase 3 – Komfort und Sicherheit
 
