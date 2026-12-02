@@ -1,13 +1,8 @@
 # ClubCraft – Roadmap
 
-**Statusstand:** Release [v0.5.4](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.4), 01.12.2026.
+**Statusstand:** Release [v0.5.5](https://github.com/LukasTaB/ClubCraft-Releases/releases/tag/v0.5.5), 02.12.2026.
 
 Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilweise“ bedeutet, dass ein Teil des genannten Umfangs verfügbar ist. Diese Roadmap enthält nur die vorgegebenen Entwicklungsziele; neue Funktionen oder Ziele werden nur nach Freigabe ergänzt. Der Stand wird bei jedem Release abgeglichen.
-
-## Nächste Schritte
-
-1. Weitere vorhandene LibreOffice- und Fakturama-Vorlagen den passenden Abrechnungsfällen zuordnen.
-2. Rechnungsversand mit Vorschau, Freigabe und Versandverlauf ergänzen.
 
 ## Phase 1 – Grundfunktionen
 
@@ -18,6 +13,7 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 - Vereinsstammdaten — **Umgesetzt:** Vereins- und Kontaktdaten, SEPA-Gläubigerdaten sowie Vereinsfarben und Logo pflegen.
 - SEPA-Mandatsverwaltung mit optionaler Ablage eingescannter Mitgliedsanträge — **Umgesetzt:** Mandats- und Zahlungsdaten lassen sich pflegen, importieren und für Einzüge prüfen. Gescannte Mitgliedsanträge und Mandate können verschlüsselt in der Mitgliederakte abgelegt werden.
 - Mitgliedskonten inklusive Rücklastschriften — **Umgesetzt:** Teil- und Sammelzahlungen lassen sich auf Forderungen eines Mitglieds verteilen. Offene Einzelbeträge und Aufhebungen bleiben zum Stichtag nachvollziehbar. Rücklastschriften sind mit dem exportierten Mitgliedseinzug und gegebenenfalls Gegenbuchungen verknüpft.
+- Beitragslauf — **Umgesetzt:** Gebuchte Beiträge für Mitglieder und Sponsoren nach Monat nachsehen und die zugehörigen Sollstellungen und Stornos öffnen.
 - Zuverlässige und jederzeit mögliche SEPA-Dateierstellung — **Umgesetzt:** Vereinslastschriften werden als `pain.008.001.08` gespeichert; frühere Dateien lassen sich unverändert erneut speichern. Bankeinreichung und Bankannahme sind damit nicht bestätigt.
 - Erweiterte Sponsorenverwaltung inklusive SEPA — **Teilweise:** Sponsorenkonten, Abrechnungen, Zahlungen, Stornos, eigene SEPA-Dateien und die zugehörigen Rücklastschriften sind vorhanden. Beitragslauf und SEPA-Lastschrift bieten eine Auswahl für Mitglieder und Sponsoren.
 - Sortierungen, Filter und Selektionen — **Teilweise:** Mitglieder und Sponsoren lassen sich suchen und filtern. Mehrfachauswahl und Sammelaktionen mit Vorschau sind in beiden Listen verfügbar. Der vollständige PC-VAB-Umfang ist offen.
@@ -28,9 +24,9 @@ Die Status beziehen sich auf Funktionen im veröffentlichten Programm. „Teilwe
 
 **Hohe Priorität**
 
-- Formular- und Vorlagengenerator — **Teilweise:** Rechnungslayouts lassen sich je Quelle als LibreOffice-OTT importieren. Die allgemeine Rechnung und die Bandenwerbung sind erprobt. Weitere Abrechnungsfälle und ein allgemeiner Formulargenerator sind offen.
+- Formular- und Vorlagengenerator — **Teilweise:** Acht vorhandene LibreOffice- und Fakturama-Layouts lassen sich je Verwendungszweck zuordnen und als Muster-PDF prüfen. Ein allgemeiner Formulargenerator bleibt offen.
 - Rechnungserstellung inklusive ZUGFeRD-E-Rechnungen — **Umgesetzt:** Gebuchte Mitglieds- und Sponsorenbeiträge lassen sich mit PDF-Entwurf ausstellen. Mit einem OTT-Layout und lokalem LibreOffice unterstützt der Rechnungslauf außerdem Hybrid-PDFs im Profil ZUGFeRD EN 16931. Die ausgestellten PDF-Dateien aus OTT-Layouts bleiben im Archiv unverändert verfügbar.
-- E-Mail-Versand inklusive Rechnungsversand — **Offen.**
+- E-Mail-Versand inklusive Rechnungsversand — **Teilweise:** Rechnungs-E-Mails mit PDF-Anhang lassen sich nach Vorschau und Freigabe per SMTP senden. Der Versandverlauf steht im Rechnungsarchiv. E-Mails für weitere Vereinsabläufe stehen noch aus.
 - MCP-Server zur Anbindung von KI-Assistenten an ClubCraft — **Offen.**
 
 ## Phase 3 – Komfort und Sicherheit
